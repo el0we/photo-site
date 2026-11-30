@@ -40,5 +40,7 @@
   {"file": "i-love-mandy.jpg", "title": "I Love Mandy", "alt": "A cyclist in a striped sweater and a helmet reading I LOVE MANDY looks at her phone while riding, panned sharp against a motion-blurred SUV and storefronts at night, in black and white", "tags": ["Street"],
    "info": {"Camera": "Canon EOS R8", "Lens": "RF28-70mm F2.8 IS STM", "Focal length": "70 mm", "Aperture": "f/2.8", "Shutter": "1/40 s", "ISO": "3200", "Date": "Nov 20, 2026"}},
   {"file": "chinatown-chicago.jpg", "title": "Chinatown - Chicago", "alt": "A man pauses with his hand to his face on a Chinatown street corner beneath a lion-face boba tea sign, pedestrian and one-way signs around him and the Chinatown gate down the street, in black and white", "tags": ["Street"],
-   "info": {"Camera": "Canon EOS R8", "Lens": "RF28-70mm F2.8 IS STM", "Focal length": "56 mm", "Aperture": "f/22", "Shutter": "1/80 s", "ISO": "1600", "Date": "Nov 21, 2026"}}
+   "info": {"Camera": "Canon EOS R8", "Lens": "RF28-70mm F2.8 IS STM", "Focal length": "56 mm", "Aperture": "f/22", "Shutter": "1/80 s", "ISO": "1600", "Date": "Nov 21, 2026"}},
+  {"file": "shopper-in-chinatown.jpg", "title": "Shopper in Chinatown", "alt": "A man in a matching red tracksuit, green cap and white sneakers walks along a sidewalk carrying a white bag, in front of a long teal board-and-batten wall scattered with fallen leaves at its base", "tags": ["Street"],
+   "info": {"Camera": "Canon EOS R8", "Lens": "RF28-70mm F2.8 IS STM", "Focal length": "28 mm", "Aperture": "f/22", "Shutter": "1/50 s", "ISO": "12800", "Date": "Nov 21, 2026"}}
 ]
